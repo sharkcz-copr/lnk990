@@ -1,0 +1,12 @@
+diff -up lnk990/Makefile.orig lnk990/Makefile
+--- lnk990/Makefile.orig	2025-10-27 21:09:15.564875067 +0100
++++ lnk990/Makefile	2025-10-27 21:09:25.380392720 +0100
+@@ -61,7 +61,7 @@ uss:
+ 
+ 
+ lnk990: $(LNKOBJS)
+-	$(CC) -o lnk990 $(LNKOBJS)
++	$(CC) -o lnk990 $(LNKOBJS) $(LDFLAGS)
+ 
+ clean:
+ 	rm -f $(LNKOBJS) lnk990
